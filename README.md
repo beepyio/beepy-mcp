@@ -52,20 +52,6 @@ Start Antigravity CLI and type `/plugin`. Open **beepy** under Installed and cho
 
 Antigravity asks you before each Beepy tool, also when it checks for your answer: allow it, or the agent never sees the answer. You can allow the tools for the conversation.
 
-### Cursor
-
-Add the server to `~/.cursor/mcp.json`:
-
-```json
-{
-  "mcpServers": {
-    "beepy": { "url": "https://mcp.beepy.io/mcp" }
-  }
-}
-```
-
-Open **Customize** in the sidebar, find `beepy` under the MCP servers and sign in.
-
 ### Another client
 
 If your client can add a remote MCP server with OAuth sign-in, add `https://mcp.beepy.io/mcp`. The [MCP guide](https://docs.beepy.io/mcp) has more.
@@ -82,7 +68,6 @@ If your client can add a remote MCP server with OAuth sign-in, add `https://mcp.
 | Client | How |
 |---|---|
 | Antigravity CLI | `agy plugin uninstall beepy` |
-| Cursor | Delete the `beepy` entry from `~/.cursor/mcp.json` |
 
 To end the agent's access as well, revoke it in the [web dashboard](https://app.beepy.io) under **Agents**.
 
