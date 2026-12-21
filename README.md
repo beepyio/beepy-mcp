@@ -19,7 +19,7 @@ This extension connects [Gemini CLI](https://github.com/google-gemini/gemini-cli
 ## Install
 
 ```sh
-gemini extensions install https://github.com/beepyio/beepy-gemini
+gemini extensions install https://github.com/beepyio/beepy-mcp
 ```
 
 Start Gemini CLI and connect your account:
