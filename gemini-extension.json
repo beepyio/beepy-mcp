@@ -1,0 +1,11 @@
+{
+  "name": "beepy",
+  "version": "1.0.0",
+  "description": "Get a notification on your phone when your agent is done, and answer its questions from there.",
+  "mcpServers": {
+    "beepy": {
+      "httpUrl": "https://mcp.beepy.io/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
