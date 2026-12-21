@@ -1,71 +1,107 @@
 <p align="center">
-  <img alt="Beepy logo" src="assets/logo.svg" width="72">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+    <img alt="Beepy logo" src="assets/logo.svg" width="96">
+  </picture>
 </p>
 
-<h1 align="center">Beepy for Gemini CLI</h1>
+<h1 align="center">Beepy for AI agents</h1>
 
-<p align="center">
-  Get a notification on your phone when your agent is done, and answer its questions from there.
-</p>
+Your AI agent finishes a task while you are away, or stops because it needs a decision. With Beepy it can tell you, ask you and read your answer.
 
-This extension connects [Gemini CLI](https://github.com/google-gemini/gemini-cli) to the Beepy MCP server at `https://mcp.beepy.io/mcp`. It holds no program and no key.
+This repository holds the files that connect an AI client to the Beepy MCP server at `https://mcp.beepy.io/mcp`. It holds no program and no key.
+
+## What your agent can do
+
+- Send a notification when a task finishes or a build fails.
+- Ask you a question with 2 to 4 options, or let you type the answer. One ask can hold up to 4 questions.
+- Read your answer once you have given it.
+- Resolve its notification when the problem is over.
+- Show a status line, such as "Running the test suite".
+
+| Tool | Title | What it does |
+|---|---|---|
+| `notify` | Send a notification | Sends a post to the agent's channel. The same `collapse_key` updates the earlier post. |
+| `ask` | Ask a question | Sends a question with 2 to 4 options or a free-text answer. At most 5 asks can wait at once. |
+| `get_answer` | Get the answer to a question | Returns the status of one of the agent's own asks, and the answer with the name of who gave it. |
+| `resolve` | Resolve a notification | Closes one of the agent's own posts. An ask still waiting on it is canceled. |
+| `set_status` | Set your status line | Shows one line under the agent's name, up to 120 characters. |
+| `list_channels` | List your channels | Returns the one channel the agent can use. |
+
+## What the agent can reach
+
+Each agent has one channel. It sends its posts and asks there. It cannot read your other channels or list the people in your workspace. The agent's app sees your name, your e-mail address and the name of the workspace. You can revoke an agent at any time. After 90 silent days, an agent has to be allowed again.
 
 ## What you need
 
-- A Beepy account on a paid plan. AI agents are not part of the Free plan. See [pricing](https://beepy.io/pricing).
-- The Beepy mobile app, signed in to the same account.
-- Gemini CLI on a computer with a browser, for the sign-in.
+A Beepy account and a workspace on a paid plan. AI agents and asks start with Pro. On Free, your scripts, servers and the API can send you posts. See [plans](https://beepy.io/pricing).
+
+You also need one of the clients below, on a computer with a browser for the sign-in.
 
 ## Install
+
+Beepy opens in your browser, and an Owner or Admin of the workspace allows the agent once. There is no key to copy.
+
+### Gemini CLI
 
 ```sh
 gemini extensions install https://github.com/beepyio/beepy-mcp
 ```
 
-Start Gemini CLI and connect your account:
+Start Gemini CLI and sign in:
 
 ```
 /mcp auth beepy
 ```
 
-Your browser opens Beepy. Choose the workspace and the channel your agent can use, then allow it. An Owner or Admin of the workspace has to do this once.
+### Antigravity CLI
+
+```sh
+agy plugin install https://github.com/beepyio/beepy-mcp
+```
+
+Start Antigravity CLI and open `/mcp`. Select the Beepy server marked `[Auth Needed]`, press Enter and choose **Authenticate**.
+
+### Cursor
+
+Add the server to `~/.cursor/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "beepy": { "url": "https://mcp.beepy.io/mcp" }
+  }
+}
+```
+
+Open **Customize** in the sidebar, find `beepy` under the MCP servers and sign in.
+
+### Another client
+
+If your client can add a remote MCP server with OAuth sign-in, add `https://mcp.beepy.io/mcp`. The [MCP guide](https://docs.beepy.io/mcp) has more.
 
 ## Try it
 
-```
-Send me a test post with Beepy.
-```
-
-```
-Run the tests. Tell me on Beepy when they finish, and ask me there before you deploy.
-```
-
-## What the agent can do
-
-| Tool | What it does |
-|---|---|
-| `notify` | Sends a post to its channel |
-| `ask` | Asks you a question with 2 to 4 options, or for a short text |
-| `get_answer` | Reads your answer |
-| `resolve` | Marks its own post as resolved |
-| `set_status` | Shows one status line in your Agents list |
-| `list_channels` | Returns the one channel it can use |
-
-The agent cannot send to another channel or see the members of your workspace.
+- When the tests finish, send me the result with Beepy.
+- Ask me with Beepy before you deploy to production: approve or deny.
+- The build works again. Resolve the Beepy notification you sent about it.
+- Ask me with Beepy for the headline of the release notes. I will type it.
 
 ## Remove
 
-```sh
-gemini extensions uninstall beepy
-```
+| Client | How |
+|---|---|
+| Gemini CLI | `gemini extensions uninstall beepy` |
+| Antigravity CLI | `agy plugin uninstall beepy` |
+| Cursor | Delete the `beepy` entry from `~/.cursor/mcp.json` |
 
-To end the agent's access as well, disconnect it in Beepy.
+To end the agent's access as well, revoke it in the [web dashboard](https://app.beepy.io) under **Agents**.
 
 ## Help
 
-[MCP guide](https://docs.beepy.io/mcp) · [Support](https://beepy.io/support) · [Status](https://status.beepy.io)
+[MCP guide](https://docs.beepy.io/mcp) · [Support](https://beepy.io/support) · [Status](https://status.beepy.io) · [Privacy](https://beepy.io/privacy) · [Terms](https://beepy.io/terms)
 
-Gemini is a trademark of Google LLC. Beepy is not affiliated with or endorsed by Google.
+Product names belong to their owners. Beepy is not affiliated with or endorsed by them.
 
 ## License
 
