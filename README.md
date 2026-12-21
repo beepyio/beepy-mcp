@@ -48,7 +48,9 @@ Beepy opens in your browser, and an Owner or Admin of the workspace allows the a
 agy plugin install https://github.com/beepyio/beepy-mcp
 ```
 
-Start Antigravity CLI and open `/mcp`. Select the Beepy server marked `[Auth Needed]`, press Enter and choose **Authenticate**.
+Start Antigravity CLI and type `/plugin`. Open **beepy** under Installed and choose **Sign in...**. Beepy opens in your browser. When you have allowed the agent, the screen in Antigravity says "signed in to mcp.beepy.io".
+
+Antigravity asks you before each Beepy tool, also when it checks for your answer: allow it, or the agent never sees the answer. You can allow the tools for the conversation.
 
 ### Cursor
 
