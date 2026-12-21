@@ -42,18 +42,6 @@ You also need one of the clients below, on a computer with a browser for the sig
 
 Beepy opens in your browser, and an Owner or Admin of the workspace allows the agent once. There is no key to copy.
 
-### Gemini CLI
-
-```sh
-gemini extensions install https://github.com/beepyio/beepy-mcp
-```
-
-Start Gemini CLI and sign in:
-
-```
-/mcp auth beepy
-```
-
 ### Antigravity CLI
 
 ```sh
@@ -91,7 +79,6 @@ If your client can add a remote MCP server with OAuth sign-in, add `https://mcp.
 
 | Client | How |
 |---|---|
-| Gemini CLI | `gemini extensions uninstall beepy` |
 | Antigravity CLI | `agy plugin uninstall beepy` |
 | Cursor | Delete the `beepy` entry from `~/.cursor/mcp.json` |
 
