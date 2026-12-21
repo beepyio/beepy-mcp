@@ -4,7 +4,7 @@
   "displayName": "Beepy",
   "version": "1.0.0",
   "description": "Your AI agent tells you when work is done, asks you before a risky step and reads your answer. Needs a workspace on a paid Beepy plan.",
-  "logo": "assets/logo.svg",
+  "logo": "assets/logo-antigravity.svg",
   "suggestedPrompts": [
     "When the tests finish, send me the result with Beepy.",
     "Ask me with Beepy before you deploy to production: approve or deny.",
