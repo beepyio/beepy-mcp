@@ -1,0 +1,23 @@
+{
+  "name": "beepy",
+  "displayName": "Beepy",
+  "version": "1.0.0",
+  "description": "Your AI agent tells you when work is done, asks you before a risky step and reads your answer. Needs a paid Beepy plan.",
+  "author": {
+    "name": "Joystery Ltd"
+  },
+  "homepage": "https://docs.beepy.io/mcp",
+  "repository": "https://github.com/beepyio/beepy-mcp",
+  "license": "MIT",
+  "keywords": [
+    "notifications",
+    "alerts",
+    "approvals",
+    "human-in-the-loop",
+    "ai-agents",
+    "ask",
+    "status"
+  ],
+  "logo": "assets/logo.svg",
+  "mcpServers": "./.cursor-plugin/mcp.json"
+}

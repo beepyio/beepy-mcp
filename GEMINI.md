@@ -1,6 +1,6 @@
 # Beepy
 
-Beepy sends posts to the user's phone and brings back their answers. Use these tools when the user asks to be notified, or asks you to check with them before a step.
+Beepy sends posts to the user and brings back their answers. Use these tools when the user asks to be notified, or asks you to check with them before a step.
 
 - `notify`: send one post when a long task is finished or has failed. Put the result in the title. Do not send a post for every step.
 - `ask`: ask a question with 2 to 4 options, or for a short text. It returns at once with an `ask_id`; call `get_answer` and wait `retry_after_s` seconds between calls while the answer is pending.

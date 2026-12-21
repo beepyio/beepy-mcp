@@ -1,0 +1,52 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "beepy",
+  "version": "1.0.0",
+  "description": "Your AI agent finishes a task while you are away, or stops because it needs a decision. With Beepy it can tell you, ask you and read your answer.",
+  "author": {
+    "name": "Joystery Ltd",
+    "url": "https://beepy.io"
+  },
+  "homepage": "https://docs.beepy.io/mcp",
+  "repository": "https://github.com/beepyio/beepy-mcp",
+  "license": "MIT",
+  "keywords": [
+    "notifications",
+    "alerts",
+    "approvals",
+    "human-in-the-loop",
+    "ai-agents",
+    "ask",
+    "status"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Beepy",
+        "shortDescription": "Your agent asks. You answer.",
+        "longDescription": "Your AI agent finishes a task while you are away, or stops because it needs a decision. With Beepy it can tell you, ask you and read your answer.\n\nWhat it can do\n- Send a notification to your Beepy channel when a task finishes or something fails.\n- Ask you a question with 2 to 4 options, or let you type the answer. One ask can hold up to 4 questions.\n- Read your answer once you have given it.\n- Resolve its notification when the problem is over.\n- Show a status line, such as \"Running the test suite\".\n\nHow you connect it\nBeepy opens in your browser, and an Owner or Admin of the workspace allows the connection once. There is no key to copy.\n\nWhat it can reach\nThe connection has one channel. It sends its posts and asks there. It cannot read your other channels or list the people in your workspace. It receives your name, your e-mail address and the name of the workspace. You can revoke it in Beepy at any time. After 90 silent days, it has to be allowed again.\n\nWhat you need\nA Beepy account and a workspace whose plan includes AI agents. This page shows what each plan includes: https://beepy.io/pricing\n\nGuide: https://docs.beepy.io/mcp",
+        "developerName": "Joystery Ltd",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Send you a notification when a task finishes or fails",
+          "Ask you a question and read your answer",
+          "Resolve a notification when the problem is over",
+          "Show a status line for the agent"
+        ],
+        "websiteURL": "https://beepy.io",
+        "supportURL": "https://beepy.io/support",
+        "privacyPolicyURL": "https://beepy.io/privacy",
+        "termsOfServiceURL": "https://beepy.io/terms",
+        "defaultPrompt": [
+          "When the tests finish, send me the result with Beepy.",
+          "Ask me with Beepy before you deploy to production: approve or deny.",
+          "Ask me with Beepy which of these three names to use, then go on with my answer."
+        ],
+        "composerIcon": "./assets/logo-512.png",
+        "composerIconDark": "./assets/logo-dark-512.png",
+        "logo": "./assets/logo-512.png",
+        "logoDark": "./assets/logo-dark-512.png"
+      }
+    }
+  }
+}

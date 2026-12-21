@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "beepy": {
+      "serverUrl": "https://mcp.beepy.io/mcp"
+    }
+  }
+}
