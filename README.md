@@ -13,6 +13,8 @@
 
 <p align="center">
   <a href="https://registry.modelcontextprotocol.io/?q=io.beepy%2Fbeepy"><img alt="MCP Registry: io.beepy/beepy" src="https://img.shields.io/badge/MCP_Registry-io.beepy%2Fbeepy-264D83?style=flat-square&labelColor=13253D"></a>
+  <a href="https://glama.ai/mcp/connectors/io.beepy/beepy"><img alt="Listed on Glama" src="https://img.shields.io/badge/Glama-listed-264D83?style=flat-square&labelColor=13253D"></a>
+  <a href="https://mcpservers.org/servers/docs-beepy-io-mcp"><img alt="Listed on mcpservers.org" src="https://img.shields.io/badge/mcpservers.org-listed-264D83?style=flat-square&labelColor=13253D"></a>
   <a href="https://docs.beepy.io/mcp"><img alt="Docs: docs.beepy.io/mcp" src="https://img.shields.io/badge/docs-docs.beepy.io%2Fmcp-264D83?style=flat-square&labelColor=13253D"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-545B65?style=flat-square&labelColor=13253D"></a>
 </p>
