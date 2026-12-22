@@ -1,11 +1,9 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
-    <img alt="Beepy logo" src="assets/logo.svg" width="96">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/beepy-mcp-banner-dark.svg">
+    <img alt="beepy. with the label mcp, then the server address https://mcp.beepy.io/mcp" src="assets/beepy-mcp-banner-light.svg" width="560">
   </picture>
 </p>
-
-<h1 align="center">Beepy for AI agents</h1>
 
 <p align="center">
   <strong>Your AI agent tells you when work is done, asks you before a risky step and reads your answer.</strong>
@@ -170,7 +168,7 @@ The [MCP guide](https://docs.beepy.io/mcp#tools-prompts-and-resources) says more
 
 [MCP guide](https://docs.beepy.io/mcp) · [Support](https://beepy.io/support) · [Status](https://status.beepy.io) · [Beepy CLI](https://github.com/beepyio/beepy-cli) · [Terms](https://beepy.io/terms)
 
-Product names belong to their owners. Beepy is not affiliated with or endorsed by them.
+Model Context Protocol® and MCP™ are trademarks of LF Projects, LLC. Product names belong to their owners. Beepy is not affiliated with or endorsed by them.
 
 ## License
 
