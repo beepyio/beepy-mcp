@@ -33,7 +33,7 @@
   </picture>
 </p>
 
-Beepy is a remote MCP server at `https://mcp.beepy.io/mcp`. Your agent sends posts and asks to its own Beepy channel, and you answer in the [web dashboard](https://app.beepy.io), on a computer or in the browser of your phone.
+Beepy is a remote MCP server at `https://mcp.beepy.io/mcp`. Your agent sends posts and asks to its own Beepy channel, and you answer in the Beepy mobile app or the [web dashboard](https://app.beepy.io).
 
 This repository holds the settings that connect an AI client to that server. It holds no program and no key.
 
@@ -96,7 +96,7 @@ Ask me with Beepy before you deploy to production: approve or deny.
 This is a test, deploy nothing.
 ```
 
-Open the [web dashboard](https://app.beepy.io) and answer. The agent then tells you what you chose.
+Open the Beepy mobile app or the [web dashboard](https://app.beepy.io) and choose **Answer** on the ask. The agent then tells you what you chose.
 
 Antigravity asks you before each Beepy tool, also when the agent checks for your answer. Allow it, or the agent never sees the answer. You can allow a tool for the whole conversation.
 
